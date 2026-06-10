@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brand Kit | Aislamientos y Forros del Caribe</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar glass">
+      <div class="logo-container">
+        <img src="/logo.png" alt="Aislamientos y Forros del Caribe Logo" class="nav-logo">
+        <span class="nav-title">Aislamientos y Forros del Caribe</span>
+      </div>
+      <div class="nav-links">
+        <a href="#colors">Colores</a>
+        <a href="#typography">Tipografía</a>
+        <a href="#copywriting">Textos</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-content">
+        <span class="badge">Brand Guidelines</span>
+        <h1>Kit de Marca Interactivo</h1>
+        <p>Todo lo que necesitas para representar profesionalmente a <strong>Aislamientos y Forros del Caribe</strong>. Haz clic en los elementos para copiarlos o descargarlos.</p>
+        <a href="#colors" class="btn btn-primary">Explorar Kit</a>
+      </div>
+    </header>
+
+    <main class="container">
+      
+      <!-- Logos Section -->
+      <section id="logos" class="card fade-in">
+        <h2>Logotipo Oficial</h2>
+        <p class="subtitle">Descarga el logotipo en alta resolución para uso digital o impresión.</p>
+        <div class="logo-showcase">
+          <div class="logo-box">
+            <img src="/logo.png" alt="Main Logo">
+          </div>
+          <div class="logo-actions">
+            <a href="/logo.png" download="Logo_Aislamientos_Caribe.png" class="btn btn-outline">
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+              Descargar PNG (Fondo Blanco)
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Colors Section -->
+      <section id="colors" class="card fade-in">
+        <h2>Paleta de Colores</h2>
+        <p class="subtitle">Haz clic en cualquier color para copiar su código HEX.</p>
+        <div class="color-grid">
+          <div class="color-swatch" data-hex="#0F3C5C" style="--bg-color: #0F3C5C;">
+            <div class="color-info">
+              <span class="color-name">Azul Industrial</span>
+              <span class="color-hex">#0F3C5C</span>
+            </div>
+          </div>
+          <div class="color-swatch" data-hex="#008FD5" style="--bg-color: #008FD5;">
+            <div class="color-info">
+              <span class="color-name">Azul Frío</span>
+              <span class="color-hex">#008FD5</span>
+            </div>
+          </div>
+          <div class="color-swatch" data-hex="#F37E12" style="--bg-color: #F37E12;">
+            <div class="color-info">
+              <span class="color-name">Naranja Térmico</span>
+              <span class="color-hex">#F37E12</span>
+            </div>
+          </div>
+          <div class="color-swatch" data-hex="#1C2126" style="--bg-color: #1C2126;">
+            <div class="color-info">
+              <span class="color-name">Gris Oscuro</span>
+              <span class="color-hex">#1C2126</span>
+            </div>
+          </div>
+          <div class="color-swatch light-swatch" data-hex="#F8FAFC" style="--bg-color: #F8FAFC;">
+            <div class="color-info">
+              <span class="color-name">Fondo Claro</span>
+              <span class="color-hex">#F8FAFC</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Typography Section -->
+      <section id="typography" class="card fade-in">
+        <h2>Tipografía (Outfit & Inter)</h2>
+        <p class="subtitle">Escribe en el cuadro de abajo para probar cómo se ven las fuentes.</p>
+        
+        <div class="type-tester">
+          <input type="text" id="type-input" value="Aislamientos y Forros del Caribe" placeholder="Escribe aquí para probar...">
+          
+          <div class="font-preview heading-font">
+            <div class="font-meta">
+              <span class="font-name">Outfit (Bold)</span>
+              <span class="font-usage">Usada para títulos y logotipo</span>
+            </div>
+            <h3 id="preview-h1">Aislamientos y Forros del Caribe</h3>
+          </div>
+
+          <div class="font-preview body-font">
+            <div class="font-meta">
+              <span class="font-name">Inter (Regular)</span>
+              <span class="font-usage">Usada para párrafos y textos largos</span>
+            </div>
+            <p id="preview-p">Aislamientos y Forros del Caribe</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Copywriting Section -->
+      <section id="copywriting" class="card fade-in">
+        <h2>Textos Oficiales (Copy)</h2>
+        <p class="subtitle">Textos listos para tus redes sociales. Haz clic en "Copiar" para usarlos.</p>
+        
+        <div class="copy-box">
+          <div class="copy-header">
+            <h4>Descripción de la Empresa (Para sección "Acerca de")</h4>
+            <button class="btn-icon copy-btn" data-target="copy-about">
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+              Copiar
+            </button>
+          </div>
+          <div class="copy-content" id="copy-about">Somos una empresa especializada en brindar soluciones eficientes de aislamiento térmico, instalación de forros, media caña y fabricación de cuartos fríos. Trabajamos con todo tipo de lámina (PVC, aluminio) para garantizar la optimización energética de tus instalaciones. Entendemos que la hotelería no se detiene. Por eso, ofrecemos atención de emergencias y ejecución de proyectos en horarios flexibles (día, tarde, noche y madrugada) para no afectar la operación de tu negocio.
+📍 Cobertura: Cancún, Zona Hotelera, Isla Blanca, Riviera Maya, Tulum. (Disponibles para Mérida y Los Cabos bajo cotización).</div>
+        </div>
+
+        <div class="copy-box">
+          <div class="copy-header">
+            <h4>Publicación de Bienvenida (Para Facebook)</h4>
+            <button class="btn-icon copy-btn" data-target="copy-post">
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+              Copiar
+            </button>
+          </div>
+          <div class="copy-content" id="copy-post">¡Soluciones en Aislamiento Térmico y Laminado Industrial! ❄️🔥
+
+Sabemos que en la industria hotelera e industrial, el control de temperatura es vital y no puede esperar. En Aislamientos y Forros del Caribe nos especializamos en la instalación y mantenimiento de:
+
+✅ Forros de Termofres y Media Caña.
+✅ Aislamiento en ductos y tuberías.
+✅ Fabricación e instalación de lámina (PVC, aluminio) para cuartos fríos y trazadores.
+
+🛠️ ¿Por qué elegirnos?
+* Cotizaciones Rápidas: Envíanos fotos de tu área a trabajar y te damos un presupuesto ágil.
+* Disponibilidad 24/7: Trabajamos en el horario que tu operación requiera (madrugadas y turnos nocturnos) para evitar interrupciones en tu servicio.
+
+📲 Contáctanos para una cotización inmediata:
+📞 WhatsApp: [INSERTA TU NÚMERO AQUÍ]
+📩 Mensaje Directo (Inbox)
+
+Damos servicio a Cancún, Isla Blanca, Riviera Maya y Tulum.</div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Aislamientos y Forros del Caribe. Brand Kit.</p>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">Copiado al portapapeles</div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
